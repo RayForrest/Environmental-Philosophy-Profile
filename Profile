@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Where the Rivers Meet: An Environmental Profile of Fort Wayne’s Three Rivers</title>
+<style>
+:root{--bg:#f6f4ee;--fg:#1d2b2a;--mut:#56655f;--card:#fff;--ac:#1f6f78;--ac2:#b5651d;--ln:#d9d4c5;--tbd:#fff3b0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10191a;--fg:#e8eee9;--mut:#a4b3ab;--card:#182426;--ac:#5fc0c9;--ac2:#e0a266;--ln:#2c3c3d;--tbd:#5a4d10}}
+:root[data-theme="dark"]{--bg:#10191a;--fg:#e8eee9;--mut:#a4b3ab;--card:#182426;--ac:#5fc0c9;--ac2:#e0a266;--ln:#2c3c3d;--tbd:#5a4d10}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.7 Georgia,"Times New Roman",serif}
+header{background:linear-gradient(135deg,#17535b,#2d8a8f 60%,#7aa86a);color:#fff;padding:72px 20px 56px;text-align:center}
+header h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.15;margin:0 auto 12px;max-width:820px}
+header p{max-width:640px;margin:0 auto;font-size:1.1rem;opacity:.92}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:center;padding:14px;background:var(--card);border-bottom:1px solid var(--ln);font:600 .85rem system-ui,sans-serif}
+nav a{color:var(--ac);text-decoration:none}
+main{max-width:780px;margin:0 auto;padding:10px 20px 60px}
+h2{font-size:1.8rem;margin:2.4em 0 .4em;color:var(--ac);line-height:1.2}
+h3{font-size:1.15rem;margin:1.6em 0 .2em;color:var(--ac2);font-family:system-ui,sans-serif}
+a{color:var(--ac)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:-30px auto 10px;max-width:780px;padding:0 20px}
+.stat{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:14px;text-align:center;font-family:system-ui,sans-serif}
+.stat b{display:block;font-size:1.6rem;color:var(--ac)}.stat span{font-size:.8rem;color:var(--mut)}
+figure{margin:1.6em 0;background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:16px;font-family:system-ui,sans-serif}
+figcaption{font-size:.82rem;color:var(--mut);margin-top:10px;line-height:1.4}
+svg{width:100%;height:auto;display:block}
+.bar{display:flex;align-items:center;gap:10px;margin:8px 0;font-size:.85rem}
+.bar i{display:block;height:24px;border-radius:4px;background:var(--ac);min-width:4px}
+.bar i.o{background:var(--ac2)}.bar em{font-style:normal;min-width:120px}.bar b{white-space:nowrap}
+.tl{display:flex;overflow-x:auto;gap:10px;padding-bottom:6px}
+.tl div{flex:0 0 150px;border-top:4px solid var(--ac);padding-top:6px;font-size:.8rem;line-height:1.35}
+.tl b{display:block;color:var(--ac2)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:4px 18px 12px}
+.box li{margin:.5em 0;font-size:.95rem;line-height:1.55}
+.refs p{padding-left:2em;text-indent:-2em;font-size:.9rem;line-height:1.55;margin:.7em 0}
+footer{text-align:center;font:.8rem system-ui,sans-serif;color:var(--mut);padding:0 20px 40px}
+</style>
+</head>
+<body>
+<header>
+<h1>Where the Rivers Meet</h1>
+<p>An environmental profile of the St. Marys, St. Joseph, and Maumee Rivers at Fort Wayne, Indiana</p>
+</header>
+<nav><a href="#place">The Place</a><a href="#people">Inhabitants</a><a href="#strengths">Strengths</a><a href="#challenges">Challenges</a><a href="#ideas">Recommendations</a><a href="#refs">References</a></nav>
+<div class="stats">
+<div class="stat"><b>137 mi</b><span>Maumee River to Lake Erie</span></div>
+<div class="stat"><b>17,000 km²</b><span>Maumee watershed</span></div>
+<div class="stat"><b>44</b><span>sewer overflow outfalls</span></div>
+<div class="stat"><b>~10,000 yrs</b><span>of human presence</span></div>
+</div>
+<main>
+
+<section id="place">
+<h2>The Place: A Confluence in a Drowned Landscape</h2>
+<p>In downtown Fort Wayne, the St. Marys River and the St. Joseph River join to form the Maumee River, which flows 137 miles northeast to Lake Erie at Toledo, Ohio (Indiana Department of Environmental Management [IDEM], n.d.). This meeting of waters is the reason the city exists. It is also the reason the region’s environmental problems travel so far: whatever enters these rivers eventually reaches the western basin of one of the Great Lakes.</p>
+<p>The terrain is a glacial inheritance. As the ice retreated, a vast meltwater body called Lake Maumee left behind a flat lakebed, and the Great Black Swamp spread across it, running from east of Fort Wayne to the Michigan line and Toledo (Fort Wayne Heritage Trail, n.d.). Today the Maumee watershed covers roughly 17,000 square kilometers across Indiana, Ohio, and Michigan. It has an average slope under two percent, poorly drained soils, and extensive tile drainage (Guo et al., 2021; “Trends in Maumee River Nitrogen Loads,” 2026). About 70 percent of the land is row crop agriculture, mostly corn and soybeans (Guo et al., 2021).</p>
+<figure>
+<svg viewBox="0 0 640 300" role="img" aria-label="Schematic map: St. Marys and St. Joseph Rivers merge at Fort Wayne to form the Maumee, which flows northeast toward Lake Erie; Eagle Marsh lies to the southwest on the continental divide.">
+<rect width="640" height="300" rx="8" fill="none"/>
+<path d="M60 250 C130 200 190 190 250 150" stroke="#2d8a8f" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M130 40 C190 70 230 110 250 150" stroke="#5fa8b8" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M250 150 C330 140 380 110 450 80 S560 40 610 30" stroke="#17535b" stroke-width="11" fill="none" stroke-linecap="round"/>
+<ellipse cx="90" cy="278" rx="52" ry="14" fill="#7aa86a" opacity=".7"/>
+<circle cx="250" cy="150" r="9" fill="#b5651d"/>
+<g font-family="system-ui,sans-serif" font-size="13" fill="currentColor">
+<text x="70" y="212">St. Marys River</text><text x="118" y="34">St. Joseph River</text>
+<text x="330" y="108" transform="rotate(-18 330 108)">Maumee River (137 mi)</text>
+<text x="262" y="176" font-weight="700">Fort Wayne / Kekionga</text>
+<text x="40" y="262" font-size="12">Eagle Marsh</text><text x="36" y="298" font-size="11">continental divide ↔</text>
+<text x="515" y="22" font-size="12">→ Lake Erie</text></g>
+</svg>
+<figcaption><b>Figure 1.</b> Schematic (not to scale) of the three rivers, the confluence, and Eagle Marsh, where water divides between the Great Lakes and Mississippi basins.</figcaption>
+</figure>
+<p>Just southwest of the city, Eagle Marsh, a restored wetland of roughly 700 acres, straddles the continental divide. Water on one side drains east to the Maumee and Lake Erie, and on the other it drains west toward the Wabash, the Mississippi, and the Gulf of Mexico (Northeast Indiana Public Radio [WBOI], 2016). Few places make the idea of a watershed so literal.</p>
+</section>
+
+<section id="people">
+<h2>Inhabitants: Past and Present</h2>
+<h3>The Myaamia and the Great Black Swamp</h3>
+<p>The confluence has been occupied by successive Indigenous cultures for as long as 10,000 years (“Fort Wayne, Indiana,” n.d.). By the 1700s the Miami, who call themselves Myaamia, had made it the capital of their confederacy at Kekionga, a name usually translated as “blackberry bush.” The three rivers also carry Myaamia names: the St. Marys is the river of the sturgeon, the St. Joseph is the Bean River, and the Maumee is the river of the Odawa (“Miami people,” n.d.). Naming rivers for fish, crops, and neighbors reveals a relationship with water that was local and specific.</p>
+<p>The war chief Little Turtle called Kekionga a “glorious gate,” a crossroads for trade and diplomacy (American Battlefield Trust, n.d.). That gate closed after the Battle of Fallen Timbers, when the United States built Fort Wayne in 1794. Treaties and later removal pushed most Myaamia families west, though the Miami Tribe of Oklahoma and the Miami Nation of Indiana remain today. Their story is one of continuity, not just loss.</p>
+<figure>
+<div class="tl">
+<div><b>~8000 BCE</b>Indigenous peoples at the confluence</div>
+<div><b>1700s</b>Kekionga, Myaamia capital</div>
+<div><b>1794</b>U.S. Fort Wayne built</div>
+<div><b>1890s</b>Great Black Swamp drained</div>
+<div><b>1990</b>First Burmese refugee arrives</div>
+<div><b>2008</b>Consent decree for sewer overflows</div>
+<div><b>2016</b>Eagle Marsh carp berm</div>
+<div><b>2024</b>Deep Rock Tunnel opens</div>
+</div>
+<figcaption><b>Figure 2.</b> Selected milestones in the human and environmental history of the confluence. Sources are listed in the references.</figcaption>
+</figure>
+<h3>Nonhuman neighbors</h3>
+<p>French observers described the swamp as teeming with wildlife, and the region’s wetlands, floodplain forests, and river corridors still shelter waterfowl, herons, fish, and mammals. Much of that habitat is gone: the swamp virtually disappeared after the drainage projects of the 1890s (Fort Wayne Heritage Trail, n.d.), and Eagle Marsh itself was drained a century ago for farmland before flooding drove farmers out and restoration began (Toledo Blade, 2012). The restored marsh now holds both habitat and an unwanted guest list. Asian carp are established in the nearby Little and Wabash Rivers but had not been detected in the Maumee as of 2012 (Toledo Blade, 2012).</p>
+<h3>Today’s residents</h3>
+<p>Allen County held 385,410 people in 2020 and an estimated 402,329 in 2025 (U.S. Census Bureau, n.d.). Growth has been shaped by newcomers. Burmese refugees began arriving in 1990, and Fort Wayne is now home to one of the largest Burmese communities in the country (Puente, 2007). Immigrants numbered about 25,300 in the county in 2019 (American Immigration Council, 2025), and nearly a quarter of county population growth from 2014 to 2019 came from immigration (WBOI, 2023).</p>
+<figure>
+<div class="bar"><em>2010</em><i style="width:62%"></i><b>355,329</b></div>
+<div class="bar"><em>2020</em><i style="width:67%"></i><b>385,410</b></div>
+<div class="bar"><em>2025 (est.)</em><i class="o" style="width:70%"></i><b>402,329</b></div>
+<figcaption><b>Figure 3.</b> Allen County population (U.S. Census Bureau, n.d.). More people means more demand on sewers, farmland, and water.</figcaption>
+</figure>
+</section>
+
+<section id="strengths">
+<h2>Environmental Strengths</h2>
+<p>The first strength is the rivers themselves: a confluence that supplies water, habitat, recreation, and identity. The second is the region’s willingness to invest in repair. Fort Wayne’s Three Rivers Protection and Overflow Reduction Tunnel (3RPORT), a roughly five-mile tunnel 150 to 200 feet below ground, is the largest infrastructure project in the city’s history, and it was inaugurated in November 2024 (City of Fort Wayne City Utilities, n.d.; Tunneling Online, 2024). It carries combined sewage to the treatment plant instead of letting it spill into the rivers.</p>
+<p>Third, local institutions are working across boundaries. The Little River Wetlands Project, Indiana DNR, and federal agencies built a nearly two-mile, $4.4 million berm at Eagle Marsh to keep Asian carp from crossing into the Great Lakes basin (WBOI, 2016; U.S. Army Corps of Engineers, 2015). Soil and Water Conservation Districts in Allen and Defiance Counties have secured grants for a watershed management plan to cut pollution entering the Maumee (IDEM, n.d.). Finally, the area’s cultural diversity brings varied knowledge of land and water that a stewardship movement can draw on.</p>
+</section>
+
+<section id="challenges">
+<h2>Environmental Challenges</h2>
+<h3>Sewage in the river</h3>
+<p>Older parts of Fort Wayne use a single pipe for sewage and stormwater. In heavy rain the system overflows into the rivers through 44 outfalls (City of Fort Wayne City Utilities, n.d.). Under a federal consent decree, the city is cutting overflow events from about 71 in a typical year to four on the St. Marys and Maumee (City of Fort Wayne City Utilities, n.d.).</p>
+<figure>
+<div class="bar"><em>Before the plan</em><i class="o" style="width:85%"></i><b>~71 / yr</b></div>
+<div class="bar"><em>Target</em><i style="width:5%"></i><b>4 / yr</b></div>
+<figcaption><b>Figure 4.</b> Typical annual combined sewer overflow events on the St. Marys and Maumee Rivers (City of Fort Wayne City Utilities, n.d.).</figcaption>
+</figure>
+<h3>Farm runoff and Lake Erie</h3>
+<p>The larger challenge is diffuse and downstream. The Maumee delivers under 5 percent of the inflow to western Lake Erie but roughly half of its phosphorus (“Trends in Maumee River Nitrogen Loads,” 2026). Spring phosphorus loads drive the severity of harmful algal blooms, such as the 2014 bloom that disrupted drinking water in Toledo (Guo et al., 2021). A modeling study estimated that about 85 percent of the river’s phosphorus load comes from farm fertilizers and manure, and the binational target is a 40 percent cut (Scavia et al., 2016).</p>
+<figure>
+<div class="bar"><em>Share of Lake Erie inflow</em><i style="width:5%"></i><b>~5%</b></div>
+<div class="bar"><em>Share of phosphorus</em><i class="o" style="width:50%"></i><b>~50%</b></div>
+<figcaption><b>Figure 5.</b> The Maumee’s outsized nutrient role in western Lake Erie (“Trends in Maumee River Nitrogen Loads,” 2026).</figcaption>
+</figure>
+<h3>Wetland loss, invasives, and a wetter climate</h3>
+<p>Draining the swamp created farmland but removed a natural sponge and filter. Invasive species are a continuing threat at the continental divide, and Guo et al. (2021) note that heavy precipitation in 2019 left record unplanted acreage in the watershed, a preview of how climate shifts will interact with farming and flooding.</p>
+
+<h3>Making sense of it with course concepts</h3>
+<p><b>Hardin’s commons.</b> Hardin (1968) argued that when a shared resource is open to all, each user gains the full benefit of using it while the costs are spread across everyone. A river is a classic commons. The city that discharges overflow and the farm that over-applies fertilizer each capture a private benefit, while Toledo’s water drinkers and Lake Erie’s fish absorb the cost. Hardin’s remedy, “mutual coercion, mutually agreed upon” (p. 1247), describes the consent decree well: a rule the community accepted and funded to protect a shared resource. Agriculture, which is mostly outside that kind of mandate, shows what remains unsolved.</p>
+<p><b>Population and limits.</b> Murdoch and Oaten describe how population growth presses against environmental limits. Allen County’s steady growth, including newcomers who chose this region, raises demand for sewer capacity, housing, and food, so cleanup targets must hold even as the population rises. Hardin made a similar point about growth and shared resources.</p>
+<p><b>Leopold’s land ethic.</b> Leopold (1949) proposed expanding the ethical community to include soils, waters, plants, and animals, and judging actions by whether they preserve the integrity and stability of that whole community (pp. 224–225). Treating the rivers as members of the community, and not just as a sewer or a drain, reframes a tunnel or a buffer strip as a duty, not a favor.</p>
+<p><b>Ecological grief.</b> In the podcast discussion of eco-grief, Atkinson frames mourning for lost ecosystems as a legitimate response to environmental change. Here there is much to mourn: a vanished swamp, a displaced river nation, and rivers that were once unsafe to touch. Recognizing that grief, rather than avoiding it, can help turn despair into the sustained local action described below.</p>
+</section>
+
+<section id="ideas">
+<h2>Recommendations</h2>
+<div class="cols">
+<div class="box">
+<h3>In the community’s hands</h3>
+<ul>
+<li><b>Slow the water.</b> Install rain gardens, rain barrels, and permeable surfaces. Less runoff in storms means fewer overflows.</li>
+<li><b>Fertilize wisely.</b> Test soil before applying, and keep lawn fertilizer away from curbs and ditches.</li>
+<li><b>Support farmers.</b> Back local Soil and Water Conservation District programs for cover crops, buffer strips, and nutrient management.</li>
+<li><b>Restore and watch.</b> Volunteer with wetland restoration, river cleanups, and invasive species monitoring.</li>
+<li><b>Honor the first stewards.</b> Add Myaamia names to signage and partner with Myaamia educators.</li>
+<li><b>Grieve together.</b> Hold river walks and storytelling nights that name losses and plan repairs.</li>
+</ul>
+</div>
+<div class="box">
+<h3>Requiring larger-scale change</h3>
+<ul>
+<li><b>Close the agricultural gap.</b> Federal and state rules should tie farm payments to measurable phosphorus reductions, the “mutual coercion” Hardin described, applied to nonpoint sources.</li>
+<li><b>Fund conservation.</b> The Farm Bill, the Great Lakes Restoration Initiative, and Clean Water State Revolving Funds need stable, sufficient funding.</li>
+<li><b>Enforce shared targets.</b> Hold the U.S. and Canada to the Great Lakes Water Quality Agreement’s 40 percent phosphorus cut.</li>
+<li><b>Protect wetlands.</b> Strengthen state and federal wetland protections and restoration incentives.</li>
+<li><b>Plan for a wetter climate.</b> Require stormwater and drainage design for heavier rainfall.</li>
+<li><b>Support tribal sovereignty.</b> Include Myaamia nations in water governance and land-return discussions.</li>
+</ul>
+</div>
+</div>
+<p>Leopold’s ethic and Hardin’s warning point the same way: a healthy river community needs both personal responsibility and shared rules. The Three Rivers show that it is possible, and this profile argues that the work has only begun.</p>
+</section>
+
+<section id="refs" class="refs">
+<h2>References</h2>
+<p>American Battlefield Trust. (n.d.). <i>Little Turtle</i>. https://battlefields.org/node/6652</p>
+<p>American Immigration Council. (2025). <i>New Americans in Allen County: The demographic and economic contributions of immigrants in the county</i>. https://www.americanimmigrationcouncil.org/wp-content/uploads/2025/01/new_americans_in_allen_county_0.pdf</p>
+<p>City of Fort Wayne City Utilities. (n.d.). <i>Tunnel Works Program frequently asked questions</i>. https://utilities.cityoffortwayne.org/projects/tunnel-works/faqs</p>
+<p>City of Fort Wayne City Utilities. (n.d.). <i>Combined sewer overflow</i>. https://utilities.cityoffortwayne.org/sewer-system/combined-sewer-overflow</p>
+<p>Fort Wayne Heritage Trail. (n.d.). <i>Forming Fort Wayne</i>. https://www.fortwayne.com/alongtheheritagetrail/forming-fort-wayne/</p>
+<p>Fort Wayne, Indiana. (n.d.). In <i>Wikipedia</i>. https://en.wikipedia.org/wiki/Fort_Wayne,_Indiana</p>
+<p>Guo, T., Johnson, L. T., LaBarge, G. A., Penn, C. J., Stumpf, R. P., Baker, D. B., &amp; Shao, G. (2021). Less agricultural phosphorus applied in 2019 led to less dissolved phosphorus transported to Lake Erie. <i>Environmental Science &amp; Technology</i>. https://repository.library.noaa.gov/view/noaa/49223/noaa_49223_DS1.pdf</p>
+<p>Hardin, G. (1968). The tragedy of the commons. <i>Science, 162</i>(3859), 1243–1248.</p>
+<p>Indiana Department of Environmental Management. (n.d.). <i>Maumee River (Upper) watershed management plan</i>. https://www.in.gov/idem/nps/resources/watershed-management-plans/maumee-river-upper-wmp-2-21</p>
+<p>Leopold, A. (1949). The land ethic. In <i>A Sand County almanac, and sketches here and there</i>. Oxford University Press.</p>
+<p>Miami people. (n.d.). In <i>Wikipedia</i>. https://en.wikipedia.org/wiki/Miami_people</p>
+<p>Northeast Indiana Public Radio. (2016, May 12). <i>Berm built to stop invasive species entering Lake Erie</i>. https://www.wboi.org/news/2016-05-12/berm-built-to-stop-invasive-species-entering-lake-erie</p>
+<p>Northeast Indiana Public Radio. (2023, September 12). <i>Immigrants’ impact on population growth, economy studied in Allen County</i>. https://www.wboi.org/news/2023-09-12/immigrants-impact-on-population-growth-economy-studied-in-allen-county</p>
+<p>Puente, M. (2007, September 30). Burmese refugees find new home in Indiana [Radio broadcast]. NPR. https://www.npr.org/transcripts/14841071</p>
+<p>Scavia, D., Kalcic, M., Muenich, R. L., Aloysius, N., Arnold, J., Boles, C., Confesor, R., DePinto, J., Gildow, M., Martin, J., Read, J., Redder, T., Robertson, D. M., Sowa, S. P., Wang, Y., White, M., &amp; Yen, H. (2016). <i>Informing Lake Erie agriculture nutrient management via scenario evaluation</i>. University of Michigan Water Center. https://pubs.usgs.gov/publication/70170956</p>
+<p>Toledo Blade. (2012, January 22). Invader nears gate to Lake Erie. https://www.toledoblade.com/local/2012/01/22/Invader-nears-gate-to-Lake-Erie-1.html</p>
+<p><i>Trends in Maumee River nitrogen loads and their complex relationship to harmful algal blooms in western Lake Erie</i>. (2026). <i>Water, 18</i>(4), 465. https://www.mdpi.com/2073-4441/18/4/465/htm</p>
+<p>Tunneling Online. (2024). <i>Fort Wayne inaugurates deep rock tunnel</i>. https://tunnelingonline.com/fort-wayne-inaugurates-deep-rock-tunnel/</p>
+<p>U.S. Army Corps of Engineers. (2015). <i>Berm helps prevent Asian carp migration at Eagle Marsh, Ind.</i> https://www.army.mil/article/160824/berm_helps_prevent_asian_carp_migration_at_eagle_marsh_ind</p>
+<p>U.S. Census Bureau. (n.d.). <i>QuickFacts: Allen County, Indiana</i>. https://www.census.gov/quickfacts/fact/csv/allencountyindiana/POP010220</p>
+</section>
+</main>
+<footer>Environmental profile project.</footer>
+</body>
+</html>
